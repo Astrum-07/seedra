@@ -4,11 +4,11 @@ const Contact = () => {
   return (
     <div>
         <div className="mycontainer">
-            <div  style={{ backgroundImage: `url(${BG})` }} className="rounded-xl w-full h-auto bg-cover bg-center bg-no-repeat p-5 flex md:flex-row flex-col items-center gap-3 my-10">
-                <div className="l">
+            <div  style={{ backgroundImage: `url(${BG})` }} className="rounded-xl w-full sm:h-[500px] h-auto bg-cover bg-center bg-no-repeat p-5 px-28 flex md:flex-row justify-between flex-col items-center gap-3 my-10 mb-28">
+                <div className="l flex flex-col justify-between gap-48 ">
                    <div className="f">
                      <h3 className=' font-semibold text-5xl leading-[112%] -tracking-wider'>Contact us</h3>
-                    <p className='font-light text-base leading-[175%]'>Send for us your request and we will get in touch with you as soon as possible</p>
+                    <p className='font-light text-base leading-[175%]'>Send for us your request and we will get <br /> in touch with you as soon as possible</p>
                    </div>
                    <div className="">
                    <p><i class="fa-solid fa-phone text-green-600"></i> <a className='font-light text-base leading-[175%]' href="tel:+380 98 782 82 23">+380 98 782 82 23</a></p>
