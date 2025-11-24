@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import "tailwindcss";
+
+.mycontainer{
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+*{
+   font-family: "Lexend", sans-serif;
+}
