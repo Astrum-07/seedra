@@ -7,6 +7,7 @@ import Product from './pages/product';
 import About from './pages/about';
 import Blog from './pages/blog';
 import Contact from './pages/contact';
+import Details from './components/Details';
 
 const App = () => {
   return (
@@ -22,6 +23,7 @@ const App = () => {
           <Route path='/about' element={<About/>}/>
           <Route path='/blog' element={<Blog/>}/>
           <Route path='/contact' element={<Contact/>}/>
+          <Route path='/products/:id' element={<Details/>}/>
         </Route>
       </Routes>
     </div>

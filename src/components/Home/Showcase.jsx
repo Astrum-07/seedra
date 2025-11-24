@@ -1,5 +1,6 @@
 import React from "react";
 import background from "../../assets/img/show-bg.png";
+import backgroundbg from "../../assets/img/barg.png";
 import Sedshow from "../../assets/img/sedshow.png"
 const Showcase = () => {
   return (
@@ -49,6 +50,11 @@ const Showcase = () => {
           <div className="r -translate-x-6 ">
             <img src={Sedshow} alt="" />
           </div>
+        </div>
+
+        <div   style={{ backgroundImage: `url(${backgroundbg})` }} className="rounded-xl w-full h-[100px] bg-cover bg-center bg-no-repeat text-center py-3 my-3">
+            <h2 className="font-semibold text-2xl leading-[131%] tracking-[-0.02em]">We sell seeds </h2>
+            <p className="font-medium text-base leading-[178%] tracking-[-0.04em] text-gray-500">that always sprout and gardening supplies which never break</p>
         </div>
       </div>
     </div>
