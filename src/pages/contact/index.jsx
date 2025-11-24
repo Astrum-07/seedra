@@ -4,7 +4,7 @@ const Contact = () => {
   return (
     <div>
         <div className="mycontainer">
-            <div  style={{ backgroundImage: `url(${BG})` }} className="rounded-xl w-full sm:h-[500px] h-auto bg-cover bg-center bg-no-repeat p-5 px-28 flex md:flex-row justify-between flex-col items-center gap-3 my-10 mb-28">
+            <div  style={{ backgroundImage: `url(${BG})` }} className="rounded-xl w-full sm:h-[500px] h-auto bg-cover bg-center bg-no-repeat p-5 sm:px-28 flex md:flex-row justify-between flex-col items-center gap-3 my-10 mb-28">
                 <div className="l flex flex-col justify-between gap-48 ">
                    <div className="f">
                      <h3 className=' font-semibold text-5xl leading-[112%] -tracking-wider'>Contact us</h3>
